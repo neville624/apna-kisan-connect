@@ -9,7 +9,7 @@
 
 ## Recognition
 
-This project received appreciation and recognition at **IGNITE–2K26, the National Level Project Expo–2K26**, held on **24 February 2026** at **Narsimha Reddy Engineering College**, Secunderabad, Telangana. The certificate records the project title as **“Asana Kisan Using Modern Technology”** and names **Siddardha Beemanapelli** as the recipient.
+According to Siddardha, this project won **Second Prize** at **IGNITE–2K26, the National Level Project Expo–2K26**, held on **24 February 2026** at **Narsimha Reddy Engineering College**, Secunderabad, Telangana. The accompanying certificate records project merit/appreciation, the project title as **“Asana Kisan Using Modern Technology”**, and **Siddardha Beemanapelli** as the recipient.
 
 The award certificate is included in [`assets/project-expo-certificate.png`](assets/project-expo-certificate.png).
 
